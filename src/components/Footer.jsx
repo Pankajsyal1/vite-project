@@ -64,7 +64,7 @@ const Footer = () => {
               <li><a href={SOCIAL_MEDIA.github} target="_blank" rel="noopener noreferrer">GitHub</a></li>
               <li><a href={SOCIAL_MEDIA.twitter} target="_blank" rel="noopener noreferrer">Twitter</a></li>
               <li><a href={SOCIAL_MEDIA.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-              <li><a href={SOCIAL_MEDIA.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href={SOCIAL_MEDIA.telegram} target="_blank" rel="noopener noreferrer">Telegram</a></li>
             </ul>
           </div>
         </div>
